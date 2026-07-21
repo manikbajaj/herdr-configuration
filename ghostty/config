@@ -1,0 +1,25 @@
+# Theme — matches your Catppuccin iTerm2 setup
+theme = Catppuccin Mocha
+
+# Font
+#Hack Nerd Font Mono, IntoneMono Nerd Font Mono
+font-family = "Hack Nerd Font Mono"
+font-size = 16
+
+# Persistence — remembers window size/position across restarts,
+# useful since you keep long-running sessions with multiple agents
+window-save-state = always
+
+# Comfortable padding, not cramped
+window-padding-x = 10
+window-padding-y = 10
+
+# Cleaner tab bar look
+macos-titlebar-style = tabs
+
+# Safety: ask before closing a pane with something running —
+# matters given you're juggling multiple live agents
+confirm-close-surface = true
+
+# Generous scrollback for reviewing long agent output
+scrollback-limit = 50000000
